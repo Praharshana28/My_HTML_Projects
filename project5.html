@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Course Registration form</title>
+    <meta name="description" content="This is a course registration form">
+    <meta name="keywords" content="course, form, registration form">
+  </head>
+  <body>
+    <h1>Course Registration Form</h1>
+    <form action="">
+    <fieldset>
+      <legend>Personal Details</legend> 
+      <table>
+        <tr>
+          <td><label for="FN">First Name</label></td>
+          <td>
+            <input maxlength="20" required name="FN" id="FN" type="text" placeholder="Ex. Ram" />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="LN">Last Name</label></td>
+          <td><input maxlength="3" optional name="LN" id="LN" type="text" placeholder="Ex. S" /></td>
+        </tr>
+        <tr>
+          <td><label for="MOBILE">Mobile Number</label></td>
+          <td>
+            <input
+              required
+              name="MOBILE"
+              id="MOBILE"
+              type="tel"
+              placeholder="Ex. 9876543219"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="MAIL">Email</label></td>
+          <td>
+            <input
+            required
+              name="MAIL"
+              id="MAIL"
+              type="email"
+              placeholder="Ex. example23@gmail.com"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="PASSWORD">Password</label></td>
+          <td>
+            <input
+            required
+              name="PASSWORD"
+              id="PASSWORD"
+              type="password"
+              placeholder="Minimum 8 Characters"
+              name=""
+              id=""
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="Confirm">Confirm Password</label></td>
+          <td>
+            <input
+            required
+              name="Confirm"
+              id="Confirm"
+              type="password"
+              placeholder="Same as Password"
+              name=""
+              id=""
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="dob">DOB</label></td>
+          <td><input required value="dob" id="dob" type="date" /></td>
+        </tr>
+        <tr>
+          <td><label for="gender">Gender</label></td>
+          <td>
+            <input type="radio" value="Male" name="gender" />Male
+            <input type="radio" value="Female" name="gender" />Female
+            <input type="radio" value="Others" name="gender" />Others
+          </td>
+        </tr>
+        <tr>
+          <td><label for="country">Select Country</label></td>
+          <td>
+            <select name="country" id="country">
+              <option value="none">SELECT COUNTRIES</option>
+              <option value="INDIA">INDIA</option>
+              <option value="USA">USA</option>
+              <option value="JAPAN">Japan</option>
+              <option value="RUSSIA">Russia</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="doc">Upload Picture</label></td>
+          <td><input required type="file" name="doc" id="doc" /></td>
+        </tr>
+        <tr>
+          <td><button type="reset">RESET</button></td>
+        </tr>
+      </table>
+    </fieldset>
+    <fieldset>
+      <legend>Course Details</legend>
+      <table>
+        <tr>
+          <td><label for="course">Select Courses</label></td>
+          <td>
+            <select name="course" id="course">
+              <option value="SELECT COURSES">SELECT COURSES</option>
+              <option value="JAVA">JAVA</option>
+              <option value="PYTHON">PYTHON</option>
+              <option value="C++">C++</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="mode">Delivery Mode</label></td>
+          <td>
+            <input required name="mode" id="mode" type="radio" />Online
+            <input type="radio" name="mode" id="mode" />Offline
+          </td>
+        </tr>
+        <tr>
+          <td><label for="feedback">Feedbacks</label></td>
+          <td>
+            <textarea optional
+              style="resize: none"
+              rows="3"
+              cols="15"
+              name=""
+              id=""
+            ></textarea>
+          </td>
+        </tr>
+        <tr>
+          <td><button type="submit">SUBMIT</button></td>
+        </tr>
+      </table>
+      </form>
+    </fieldset>
+  </body>
+</html>
